@@ -1,0 +1,1242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品小说笔仙阁_笔仙阁悬疑灵异小说_精品小说分类排行榜</title>
+<meta name="description" content="精品小说笔仙阁汇集悬疑灵异、都市奇谈、民俗怪谈与古典武侠等精品小说，提供分类榜单、新书更新、深度书评与读者评论，适合喜欢沉浸式阅读的网络小说读者挑选下一本。">
+<meta name="keywords" content="悬疑灵异小说,民俗怪谈,都市奇谈,古典武侠,网络小说榜单">
+<style>
+:root{
+  --ink:#12100f;
+  --ink-2:#2a2523;
+  --paper:#f6f1e7;
+  --paper-2:#fbf8f1;
+  --paper-3:#efe7d8;
+  --line:#d9cdb8;
+  --line-2:#c4b49a;
+  --accent:#8f2f2a;
+  --accent-2:#b8471f;
+  --gold:#a8843c;
+  --green:#3d5c4a;
+  --muted:#6f6457;
+  --radius:10px;
+  --radius-s:6px;
+  --shadow:0 2px 0 rgba(18,16,15,.06),0 12px 28px -18px rgba(18,16,15,.35);
+  --font:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"STSong",serif;
+  --font-sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --announce-h:38px;
+  --header-h:64px;
+  --offset:calc(var(--announce-h) + var(--header-h) + 12px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font-sans);
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--font);font-weight:700;line-height:1.35;margin:0}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+button{font:inherit;color:inherit}
+
+/* 吸顶：公告条 + 页头 */
+.sticky-top{position:sticky;top:0;z-index:60}
+.announce{
+  height:var(--announce-h);
+  display:flex;align-items:center;
+  background:linear-gradient(90deg,#1b1714,#2a221d 60%,#3a2b21);
+  color:#f4e7d3;
+  font-size:13px;
+  letter-spacing:.02em;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.announce .wrap{display:flex;align-items:center;gap:14px;width:100%;overflow:hidden}
+.announce .tag{
+  flex:none;background:var(--accent);color:#fff;font-size:11px;
+  padding:2px 8px;border-radius:3px;letter-spacing:.12em;
+}
+.announce .msg{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.announce .msg b{color:#f0c987;font-weight:600}
+.announce .live{margin-left:auto;flex:none;color:#c9b79a;font-size:12px;display:none}
+@media(min-width:900px){.announce .live{display:block}}
+
+.site-header{
+  height:var(--header-h);
+  background:rgba(251,248,241,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.site-header .wrap{
+  height:100%;display:flex;align-items:center;gap:22px;
+}
+.wrap{width:min(1340px,100% - 40px);margin-inline:auto}
+@media(max-width:740px){.wrap{width:calc(100% - 28px)}}
+
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-family:var(--font);font-size:19px;font-weight:700;letter-spacing:.06em}
+.brand-sub{font-size:10px;color:var(--muted);letter-spacing:.22em}
+
+.nav{display:flex;align-items:center;gap:2px;margin-left:6px;flex-wrap:nowrap;overflow:hidden}
+.nav a{
+  font-size:13.5px;padding:6px 10px;border-radius:var(--radius-s);color:var(--ink-2);
+  white-space:nowrap;
+}
+.nav a:hover{background:var(--paper-3);color:var(--accent)}
+.nav a.active{color:var(--accent);font-weight:600}
+
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+.search-mini{display:flex;align-items:center;border:1px solid var(--line-2);border-radius:20px;background:var(--paper-2);padding:0 4px 0 12px;height:34px}
+.search-mini input{
+  border:0;background:transparent;outline:none;width:130px;font-size:13px;color:var(--ink);
+  font-family:var(--font-sans);
+}
+.search-mini input::placeholder{color:#a2978a}
+.search-mini button{
+  border:0;background:var(--ink);color:var(--paper);width:26px;height:26px;border-radius:50%;
+  cursor:pointer;display:grid;place-items:center;font-size:13px;
+}
+.btn-ghost{
+  border:1px solid var(--line-2);background:var(--paper-2);
+  padding:7px 14px;border-radius:20px;font-size:13px;cursor:pointer;
+}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.menu-btn{display:none;border:1px solid var(--line-2);background:var(--paper-2);border-radius:8px;padding:7px 10px;cursor:pointer}
+.menu-btn:focus-visible,.search-mini button:focus-visible,a:focus-visible,button:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;
+}
+@media(max-width:1024px){
+  .nav{display:none}
+  .nav.open{
+    display:flex;position:absolute;top:100%;left:0;right:0;background:var(--paper-2);
+    flex-wrap:wrap;padding:10px;gap:4px;border-bottom:1px solid var(--line);overflow:visible;
+  }
+  .site-header{position:relative}
+  .sticky-top{position:sticky}
+  .menu-btn{display:block}
+  .search-mini input{width:100px}
+}
+@media(max-width:740px){
+  .search-mini{display:none}
+  .header-tools .btn-ghost{display:none}
+  .brand-sub{display:none}
+}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(143,47,42,.14),transparent 65%),
+    radial-gradient(700px 380px at 8% 110%,rgba(168,132,60,.16),transparent 60%),
+    var(--paper-2);
+  border-bottom:1px solid var(--line);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(18,16,15,.035) 1px,transparent 1px);
+  background-size:100% 34px;pointer-events:none;
+}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:44px;padding:52px 0 56px;align-items:center;
+}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr;gap:30px;padding:36px 0 40px}}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;
+  color:var(--accent);border:1px solid rgba(143,47,42,.3);border-radius:20px;
+  padding:4px 12px;background:rgba(143,47,42,.06);margin-bottom:18px;
+}
+.hero-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.hero h1{
+  font-size:clamp(34px,5vw,58px);letter-spacing:.04em;margin-bottom:16px;
+}
+.hero h1 .seal{
+  display:inline-block;vertical-align:top;margin-left:10px;margin-top:6px;
+  font-size:13px;font-family:var(--font-sans);letter-spacing:.1em;
+  background:var(--accent);color:#fff;padding:3px 8px;border-radius:4px;line-height:1.4;
+}
+.hero-desc{font-size:15.5px;color:var(--ink-2);max-width:34em;line-height:1.85;margin-bottom:22px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.btn-primary{
+  background:var(--ink);color:var(--paper);border:1px solid var(--ink);
+  padding:10px 22px;border-radius:24px;font-size:14px;cursor:pointer;display:inline-block;
+}
+.btn-primary:hover{background:var(--accent);border-color:var(--accent)}
+.btn-line{
+  border:1px solid var(--line-2);background:transparent;color:var(--ink);
+  padding:10px 22px;border-radius:24px;font-size:14px;cursor:pointer;display:inline-block;
+}
+.btn-line:hover{border-color:var(--accent);color:var(--accent)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;border-top:1px dashed var(--line-2);padding-top:18px}
+.hero-stats div{font-size:12.5px;color:var(--muted)}
+.hero-stats strong{display:block;font-family:var(--font);font-size:22px;color:var(--ink);line-height:1.2}
+
+.hero-art{position:relative;min-height:300px}
+.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 30px rgba(18,16,15,.12))}
+.hero-note{
+  position:absolute;right:0;bottom:8px;background:var(--paper-2);border:1px solid var(--line);
+  border-left:3px solid var(--gold);border-radius:var(--radius-s);padding:8px 12px;
+  font-size:12px;color:var(--muted);box-shadow:var(--shadow);max-width:220px;
+}
+
+/* 主体三栏 */
+.layout{
+  display:grid;grid-template-columns:176px minmax(0,1fr) 248px;
+  gap:34px;padding:36px 0 10px;align-items:start;
+}
+@media(max-width:1180px){
+  .layout{grid-template-columns:minmax(0,1fr) 260px;gap:28px}
+  .col-left{display:none}
+}
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr;gap:26px}
+  .col-right{order:2}
+}
+.col-left{position:sticky;top:var(--offset);font-size:13.5px}
+.channel-box{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-2);overflow:hidden}
+.channel-box h2{
+  font-size:12px;letter-spacing:.18em;color:var(--muted);font-family:var(--font-sans);
+  font-weight:600;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--paper-3);
+}
+.channel-list{list-style:none;margin:0;padding:6px}
+.channel-list a{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  padding:7px 9px;border-radius:var(--radius-s);color:var(--ink-2);
+}
+.channel-list a:hover{background:var(--paper-3);color:var(--accent)}
+.channel-list .n{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.channel-tip{
+  margin-top:14px;padding:12px;border-radius:var(--radius);background:var(--paper-3);
+  font-size:12px;color:var(--muted);line-height:1.7;
+}
+.channel-tip b{color:var(--accent);display:block;margin-bottom:2px;font-family:var(--font)}
+
+.col-main{min-width:0}
+.col-right{position:sticky;top:var(--offset);display:flex;flex-direction:column;gap:18px}
+
+/* 板块通用 */
+section[id]{scroll-margin-top:var(--offset)}
+.board{margin-bottom:38px}
+.board-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:16px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.board-head h2{font-size:21px;letter-spacing:.02em}
+.board-head .en{font-size:11px;letter-spacing:.2em;color:var(--muted);margin-left:auto;white-space:nowrap}
+.board-head .lead{font-size:12.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+@media(max-width:600px){.board-head .en,.board-head .lead{display:none}}
+
+/* 概览 */
+.overview{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;position:relative;box-shadow:var(--shadow);
+}
+.overview::before{
+  content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:3px;
+  background:linear-gradient(var(--accent),var(--gold));
+}
+.overview p{font-size:14.5px;color:var(--ink-2);text-align:justify}
+.overview p:last-child{margin-bottom:0}
+.overview .kw{color:var(--accent);font-weight:600}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:1024px){.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.card-grid{grid-template-columns:1fr}}
+.novel-card{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-2);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease;
+}
+.novel-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.novel-card .cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-3)}
+.novel-card .cover img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.novel-card:hover .cover img{transform:scale(1.04)}
+.novel-card .badge{
+  position:absolute;top:8px;left:8px;background:rgba(18,16,15,.82);color:#f3e6d0;
+  font-size:11px;padding:2px 8px;border-radius:3px;letter-spacing:.06em;
+}
+.novel-card .heat{
+  position:absolute;bottom:8px;right:8px;background:rgba(143,47,42,.92);color:#fff;
+  font-size:11px;padding:2px 7px;border-radius:3px;font-variant-numeric:tabular-nums;
+}
+.novel-card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.novel-card h3{font-size:16px;letter-spacing:.01em}
+.novel-card .meta{font-size:11.5px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+.novel-card .tags{display:flex;gap:5px;flex-wrap:wrap}
+.tag{
+  font-size:11px;padding:1px 7px;border-radius:3px;background:var(--paper-3);
+  color:var(--muted);border:1px solid var(--line);white-space:nowrap;
+}
+.tag.hot{background:rgba(143,47,42,.08);color:var(--accent);border-color:rgba(143,47,42,.25)}
+.novel-card .desc{font-size:12.5px;color:var(--ink-2);line-height:1.7;margin:0}
+
+/* 更新流 */
+.update-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--paper-2)}
+.update-list li{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:baseline;
+  padding:11px 16px;border-bottom:1px dashed var(--line);font-size:13.5px;
+}
+.update-list li:last-child{border-bottom:0}
+.update-list li:hover{background:var(--paper-3)}
+.update-list .time{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.update-list .t{font-weight:600;font-family:var(--font);font-size:14.5px;margin-right:6px}
+.update-list .s{color:var(--ink-2);font-size:13px}
+.update-list .st{font-size:11px;padding:1px 7px;border-radius:10px;border:1px solid var(--line-2);color:var(--muted);white-space:nowrap}
+.update-list .st.new{color:var(--accent);border-color:rgba(143,47,42,.35);background:rgba(143,47,42,.06)}
+@media(max-width:600px){
+  .update-list li{grid-template-columns:minmax(0,1fr);gap:3px}
+  .update-list .st{justify-self:start}
+}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:900px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cat-item{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-2);
+  padding:12px 14px;display:flex;flex-direction:column;gap:3px;
+}
+.cat-item:hover{border-color:var(--accent);background:rgba(143,47,42,.04)}
+.cat-item strong{font-family:var(--font);font-size:15px}
+.cat-item span{font-size:11.5px;color:var(--muted)}
+
+/* 深度解析 */
+.longread{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;
+}
+.longread h3{font-size:17px;margin:22px 0 8px;padding-left:12px;border-left:3px solid var(--gold);letter-spacing:.01em}
+.longread h3:first-of-type{margin-top:4px}
+.longread p{font-size:14.5px;color:var(--ink-2);text-align:justify}
+.longread ul li{font-size:14px;color:var(--ink-2);margin-bottom:5px}
+.longread ul li b{color:var(--ink)}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.compare{grid-template-columns:1fr}}
+.compare-panel{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-2);overflow:hidden}
+.compare-panel header{background:var(--ink);color:var(--paper);padding:9px 14px;font-family:var(--font);font-size:14px;letter-spacing:.04em}
+.compare-panel:nth-child(2) header{background:var(--accent)}
+.compare-panel:nth-child(3) header{background:var(--green)}
+.compare-panel ul{list-style:none;margin:0;padding:12px 14px;font-size:13px;color:var(--ink-2)}
+.compare-panel li{padding:6px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:8px}
+.compare-panel li:last-child{border-bottom:0}
+.compare-panel li span:last-child{color:var(--muted);font-size:12px;text-align:right}
+
+/* 体验路径步骤 */
+.steps{list-style:none;margin:0;padding:0;counter-reset:step;display:grid;gap:12px}
+.steps li{
+  counter-increment:step;position:relative;padding:14px 16px 14px 58px;
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-2);
+  font-size:13.5px;color:var(--ink-2);
+}
+.steps li::before{
+  content:counter(step,decimal-leading-zero);position:absolute;left:14px;top:13px;
+  font-family:var(--font);font-size:19px;color:var(--gold);font-weight:700;
+}
+.steps li b{color:var(--ink);font-family:var(--font);font-size:14.5px;display:block;margin-bottom:2px}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--paper-2)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:13px 18px 13px 40px;position:relative;font-size:14.5px;font-weight:600;
+  font-family:var(--font);list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";position:absolute;left:16px;top:11px;color:var(--accent);font-size:18px;font-weight:400;
+  font-family:var(--font-sans);
+}
+.faq details[open] summary::before{content:"−"}
+.faq summary:hover{background:var(--paper-3)}
+.faq .ans{padding:0 18px 14px 40px;font-size:13.5px;color:var(--ink-2);line-height:1.8}
+
+/* 评论 */
+.comment-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:740px){.comment-list{grid-template-columns:1fr}}
+.comment{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-2);
+  padding:12px 14px;font-size:13px;color:var(--ink-2);
+}
+.comment .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:none;
+  font-size:12px;color:#fff;font-family:var(--font);background:var(--ink);
+}
+.comment .name{font-size:12.5px;font-weight:600;color:var(--ink)}
+.comment .on{font-size:11px;color:var(--muted);margin-left:auto;white-space:nowrap}
+.comment p{margin:0;line-height:1.7}
+
+/* 资讯 */
+.news-list{display:grid;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-2);
+  padding:10px;align-items:start;
+}
+.news-item img{width:112px;height:78px;object-fit:cover;border-radius:var(--radius-s)}
+.news-item h3{font-size:15px;margin-bottom:4px}
+.news-item .date{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.news-item p{font-size:12.5px;color:var(--ink-2);margin:4px 0 0;line-height:1.65}
+@media(max-width:520px){
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:140px}
+}
+
+/* 相关推荐标签 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:8px}
+.rec-tags a{
+  font-size:13px;padding:6px 13px;border-radius:18px;border:1px solid var(--line-2);
+  background:var(--paper-2);color:var(--ink-2);
+}
+.rec-tags a:hover{border-color:var(--accent);color:var(--accent);background:rgba(143,47,42,.05)}
+.rec-tags a .c{color:var(--muted);font-size:11px;margin-left:4px}
+
+/* 榜单 */
+.rank-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--paper-2)}
+.rank-list li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);font-size:13.5px}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .no{font-family:var(--font);font-size:16px;color:var(--line-2);text-align:center;font-weight:700}
+.rank-list li:nth-child(1) .no{color:var(--accent)}
+.rank-list li:nth-child(2) .no{color:var(--gold)}
+.rank-list li:nth-child(3) .no{color:var(--green)}
+.rank-list .nm{font-weight:600;font-family:var(--font);font-size:14.5px}
+.rank-list .sub{font-size:11.5px;color:var(--muted);display:block;font-family:var(--font-sans);font-weight:400}
+.rank-list .score{font-size:12px;color:var(--accent);font-variant-numeric:tabular-nums}
+
+/* 侧栏 */
+.side-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-2);overflow:hidden}
+.side-card h2{
+  font-family:var(--font-sans);font-size:12px;letter-spacing:.16em;color:var(--muted);
+  font-weight:600;padding:11px 14px;background:var(--paper-3);border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:6px;
+}
+.side-card h2::before{content:"";width:3px;height:12px;background:var(--accent);border-radius:2px}
+.side-card .inner{padding:8px 12px 12px}
+.hot-side{list-style:none;margin:0;padding:0;counter-reset:h}
+.hot-side li{counter-increment:h;display:flex;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px;align-items:baseline}
+.hot-side li:last-child{border-bottom:0}
+.hot-side li::before{
+  content:counter(h);font-family:var(--font);font-size:13px;color:var(--muted);width:14px;flex:none;
+}
+.hot-side li:nth-child(-n+3)::before{color:var(--accent);font-weight:700}
+.hot-side .t{font-weight:600}
+.hot-side .m{font-size:11px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+.dir-list{list-style:none;margin:0;padding:0;font-size:13px}
+.dir-list li{border-bottom:1px dashed var(--line)}
+.dir-list li:last-child{border-bottom:0}
+.dir-list a{display:block;padding:7px 0;color:var(--ink-2)}
+.dir-list a:hover{color:var(--accent)}
+
+.quote-card{
+  border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--radius);
+  background:var(--paper-2);padding:14px 16px;font-size:13px;color:var(--ink-2);
+}
+.quote-card .q{font-family:var(--font);font-size:14.5px;line-height:1.8;color:var(--ink);margin-bottom:8px}
+.quote-card .by{font-size:11.5px;color:var(--muted);text-align:right}
+
+.filter-bar{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.filter-bar button{
+  border:1px solid var(--line-2);background:var(--paper-2);border-radius:16px;
+  padding:4px 13px;font-size:12.5px;cursor:pointer;color:var(--ink-2);
+}
+.filter-bar button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.empty-msg{font-size:13px;color:var(--muted);padding:14px;border:1px dashed var(--line-2);border-radius:var(--radius);text-align:center}
+
+/* 页尾 */
+.site-footer{margin-top:22px;background:#151210;color:#c8bdae;font-size:13px}
+.footer-top{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;
+  padding:42px 0 32px;border-bottom:1px solid rgba(255,255,255,.08);
+}
+@media(max-width:900px){.footer-top{grid-template-columns:1fr 1fr;gap:24px}}
+@media(max-width:560px){.footer-top{grid-template-columns:1fr}}
+.footer-brand .brand-name{color:#f4e8d6;font-size:20px}
+.footer-brand .brand-sub{color:#8d8272}
+.footer-brand p{margin-top:12px;color:#9c9284;line-height:1.8;font-size:12.5px;max-width:26em}
+.footer-col h3{font-family:var(--font-sans);font-size:12px;letter-spacing:.16em;color:#8d8272;font-weight:600;margin-bottom:12px}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.footer-col a{color:#c8bdae;font-size:13px}
+.footer-col a:hover{color:#f0c987}
+.footer-bottom{padding:18px 0 28px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:12px;color:#7d7365}
+.footer-bottom .links{display:flex;gap:14px;flex-wrap:wrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">更新</span>
+      <span class="msg">本周新增 <b>12 部</b> 悬疑灵异长篇，<b>《纸扎铺夜话》</b> 已更新至第 214 章；<b>民俗怪谈专题</b> 收录 36 部完本。</span>
+      <span class="live">最近同步 11-29 06:40</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="精品小说笔仙阁首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="笔仙阁图形标志">
+          <rect x="1.5" y="1.5" width="37" height="37" rx="8" fill="#12100f"/>
+          <path d="M11 28.5c3.6-1.4 6-4.6 7.2-9.2 1.1-4.3 3.2-7.2 6.9-8.8-1.3 3.4-1.6 6.4-.9 9 .8 2.9 2.7 4.9 5.6 6.1-3.5.3-6.4-.6-8.7-2.7-1.9 3.1-5.3 5.2-10.1 5.6Z" fill="#d9b169"/>
+          <circle cx="27.5" cy="12.5" r="1.6" fill="#8f2f2a"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">精品小说笔仙阁</span>
+          <span class="brand-sub">NOVEL PAVILION</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="主题导航">
+        <a href="#overview" class="active">领域概览</a>
+        <a href="#featured">精选书单</a>
+        <a href="#updates">更新动态</a>
+        <a href="#categories">分类入口</a>
+        <a href="#longread">深度解析</a>
+        <a href="#guide">阅读指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#comments">读者评论</a>
+        <a href="#news">相关资讯</a>
+        <a href="#rank">热门榜单</a>
+      </nav>
+
+      <div class="header-tools">
+        <form class="search-mini" id="searchForm" role="search" aria-label="站内书单搜索">
+          <input type="search" id="searchInput" placeholder="搜书名/类型" aria-label="输入书名或类型关键词">
+          <button type="submit" aria-label="搜索">搜</button>
+        </form>
+        <a class="btn-ghost" href="#featured">开始阅读</a>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-label="精品小说笔仙阁首屏">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-kicker">悬疑 · 灵异 · 民俗 · 都市奇谈</span>
+        <h1>精品小说笔仙阁<span class="seal">藏书阁</span></h1>
+        <p class="hero-desc">
+          一间以中式怪谈与悬疑推理为主线的线上藏书阁。收录悬疑灵异长篇、民俗怪谈短篇集、都市奇谈与古典武侠四类主干，按连载进度与读者评分分层陈列，提供章节更新、完本合集与类型对照，帮助你在一堆相似书名里快速判断哪一本值得从头读起。
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#featured">浏览精选书单</a>
+          <a class="btn-line" href="#updates">查看今日更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,286</strong>在架长篇</div>
+          <div><strong>36</strong>民俗怪谈完本</div>
+          <div><strong>214</strong>《纸扎铺夜话》最新章节</div>
+          <div><strong>4.7</strong>读者综合评分</div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <svg viewBox="0 0 420 340" role="img" aria-label="笔仙阁藏书阁夜景插画：层叠书架与月光窗格">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1c1815"/>
+              <stop offset="1" stop-color="#332a22"/>
+            </linearGradient>
+            <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f3e2c2"/>
+              <stop offset="1" stop-color="#d9b169"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="420" height="340" rx="14" fill="url(#sky)"/>
+          <g stroke="#4a3d31" stroke-width="1">
+            <path d="M0 90h420M0 160h420M0 230h420"/>
+            <path d="M70 0v340M140 0v340M210 0v340M280 0v340M350 0v340"/>
+          </g>
+          <circle cx="322" cy="66" r="34" fill="url(#moon)" opacity=".92"/>
+          <circle cx="322" cy="66" r="46" fill="none" stroke="#a8843c" stroke-opacity=".35" stroke-dasharray="3 5"/>
+          <g fill="#8f2f2a" opacity=".85">
+            <rect x="26" y="196" width="10" height="34" rx="2"/>
+            <rect x="40" y="188" width="10" height="42" rx="2"/>
+            <rect x="54" y="204" width="10" height="26" rx="2"/>
+          </g>
+          <g fill="#a8843c" opacity=".8">
+            <rect x="250" y="200" width="10" height="30" rx="2"/>
+            <rect x="264" y="192" width="10" height="38" rx="2"/>
+            <rect x="278" y="206" width="10" height="24" rx="2"/>
+            <rect x="292" y="198" width="10" height="32" rx="2"/>
+          </g>
+          <g fill="#d9b169" opacity=".55">
+            <rect x="120" y="252" width="10" height="26" rx="2"/>
+            <rect x="134" y="244" width="10" height="34" rx="2"/>
+            <rect x="148" y="256" width="10" height="22" rx="2"/>
+          </g>
+          <rect x="0" y="288" width="420" height="52" fill="#221b15"/>
+          <path d="M0 288h420" stroke="#4a3d31"/>
+          <g stroke="#d9b169" stroke-opacity=".5" fill="none">
+            <circle cx="80" cy="112" r="3"/>
+            <circle cx="196" cy="78" r="2.4"/>
+            <circle cx="150" cy="140" r="2"/>
+            <circle cx="360" cy="150" r="2.6"/>
+          </g>
+          <path d="M40 300c22-6 40-6 62 0" stroke="#8f2f2a" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M320 302c20-5 38-5 58 0" stroke="#3d5c4a" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div class="hero-note">夜灯长明，读到第 214 章也不怕断更提示。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏主体 -->
+  <div class="wrap layout">
+
+    <!-- 左频道索引 -->
+    <aside class="col-left" aria-label="频道索引">
+      <div class="channel-box">
+        <h2>频道索引</h2>
+        <ul class="channel-list">
+          <li><a href="#categories">悬疑推理<span class="n">418</span></a></li>
+          <li><a href="#categories">民俗怪谈<span class="n">263</span></a></li>
+          <li><a href="#categories">都市奇谈<span class="n">197</span></a></li>
+          <li><a href="#categories">古典武侠<span class="n">142</span></a></li>
+          <li><a href="#categories">灵异短篇集<span class="n">96</span></a></li>
+          <li><a href="#categories">盗墓探险<span class="n">88</span></a></li>
+          <li><a href="#categories">志怪笔记体<span class="n">63</span></a></li>
+          <li><a href="#categories">民国诡事<span class="n">54</span></a></li>
+          <li><a href="#rank">完本合集<span class="n">312</span></a></li>
+        </ul>
+      </div>
+      <div class="channel-tip">
+        <b>阅读建议</b>
+        第一次来，先从《纸扎铺夜话》前 20 章试读，再决定是否跟进长篇连载。
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="col-main">
+
+      <!-- 1. 领域概览 -->
+      <section class="board" id="overview">
+        <div class="board-head">
+          <h2>悬疑灵异小说的四个主干方向</h2>
+          <span class="en">OVERVIEW</span>
+        </div>
+        <div class="overview">
+          <p>
+            精品小说笔仙阁所陈列的内容，属于中文网络小说里辨识度较高的一支：以中式怪谈、悬疑推理、民俗禁忌为骨架的长篇与短篇集。它大致分成四个方向。第一是<b>悬疑推理</b>，靠案件结构、线索回收和信息差推进，读的是解谜过程；代表条目如《第九档案室》《雨夜访客名单》。第二是<b>民俗怪谈</b>，把地方风俗、禁忌规矩、纸扎与庙会写进故事，氛围重于诡计，像《纸扎铺夜话》《七月半不回头》就属于这一类。
+          </p>
+          <p>
+            第三是<b>都市奇谈</b>，场景放在写字楼、老小区、地铁末班车，讲的是熟悉空间里突然出现的不合常理；《末班地铁第 13 节》《夜班保安日志》是常被点开的书名。第四是<b>古典武侠与志怪笔记体</b>，语言偏古雅，故事多用短章串联，适合睡前读一段。这四类的更新节奏差别很大：长篇连载通常日更 1—2 章，短篇集按周或按卷更新，完本合集则更适合一口气追完。
+          </p>
+          <p>
+            当前值得关注的具体内容有三处：一是《纸扎铺夜话》进入第二卷“引魂灯”，主角线索开始回收；二是民俗怪谈专题新增 36 部完本，其中《山神不吃供》《河灯不渡人》评分都在 4.6 以上；三是古典武侠分区上架了《刀走偏锋录》修订版，补齐了旧版缺失的三章。挑选时可以先看类型标签，再看更新状态与评分，最后用前二十章判断文风是否合口味。
+          </p>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="board" id="featured">
+        <div class="board-head">
+          <h2>精选书单：九本当下可读的悬疑灵异长篇</h2>
+          <span class="lead">按评分与更新稳定度筛选</span>
+        </div>
+        <div class="filter-bar" role="group" aria-label="按类型筛选书单">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="悬疑推理" aria-pressed="false">悬疑推理</button>
+          <button type="button" data-filter="民俗怪谈" aria-pressed="false">民俗怪谈</button>
+          <button type="button" data-filter="都市奇谈" aria-pressed="false">都市奇谈</button>
+          <button type="button" data-filter="古典武侠" aria-pressed="false">古典武侠</button>
+        </div>
+        <div class="card-grid" id="cardGrid">
+
+          <article class="novel-card" data-cat="民俗怪谈">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bixiange-zhizha47/400/300" width="400" height="300" loading="lazy" alt="纸扎铺夜话小说封面：夜色中的纸扎铺门面">
+              <span class="badge">民俗怪谈</span>
+              <span class="heat">热度 9.8万</span>
+            </div>
+            <div class="body">
+              <h3>纸扎铺夜话</h3>
+              <div class="meta"><span>连载中</span><span>第 214 章</span><span>评分 4.8</span></div>
+              <div class="tags"><span class="tag hot">纸扎禁忌</span><span class="tag">阴匠传承</span><span class="tag">长线伏笔</span></div>
+              <p class="desc">以一间祖传纸扎铺为轴，写扎纸人不接的三类活计。第二卷“引魂灯”开始回收第一卷埋下的灯油线索，适合喜欢规矩感强的读者。</p>
+            </div>
+          </article>
+
+          <article class="novel-card" data-cat="悬疑推理">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bixiange-dangan09/400/300" width="400" height="300" loading="lazy" alt="第九档案室小说封面：档案柜与走廊灯光">
+              <span class="badge">悬疑推理</span>
+              <span class="heat">热度 8.4万</span>
+            </div>
+            <div class="body">
+              <h3>第九档案室</h3>
+              <div class="meta"><span>连载中</span><span>第 176 章</span><span>评分 4.7</span></div>
+              <div class="tags"><span class="tag">冷案重启</span><span class="tag hot">双线叙事</span><span class="tag">证据链</span></div>
+              <p class="desc">一套编号错乱的老档案牵出十年前的失踪案。看点在于每卷收束一个独立案，同时把主线往档案室内部推一层。</p>
+            </div>
+          </article>
+
+          <article class="novel-card" data-cat="都市奇谈">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bixiange-ditie13/400/300" width="400" height="300" loading="lazy" alt="末班地铁第13节小说封面：末班地铁车厢">
+              <span class="badge">都市奇谈</span>
+              <span class="heat">热度 7.9万</span>
+            </div>
+            <div class="body">
+              <h3>末班地铁第 13 节</h3>
+              <div class="meta"><span>连载中</span><span>第 92 章</span><span>评分 4.5</span></div>
+              <div class="tags"><span class="tag hot">城市传说</span><span class="tag">短章体</span><span class="tag">通勤场景</span></div>
+              <p class="desc">每章一个乘客的遭遇，主角是地铁检修班的夜班工。短章结构适合碎片时间，单章读完不吃力。</p>
+            </div>
+          </article>
+
+          <article class="novel-card" data-cat="民俗怪谈">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bixiange-shanShen22/400/300" width="400" height="300" loading="lazy" alt="山神不吃供小说封面：山道与旧庙">
+              <span class="badge">民俗怪谈</span>
+              <span class="heat">热度 6.6万</span>
+            </div>
+            <div class="body">
+              <h3>山神不吃供</h3>
+              <div class="meta"><span>已完本</span><span>全 386 章</span><span>评分 4.6</span></div>
+              <div class="tags"><span class="tag">山村禁忌</span><span class="tag hot">完本合集</span><span class="tag">祭祀规矩</span></div>
+              <p class="desc">写一个外来测绘队进山后，发现村中祭山流程被人改过。完本可一口气追，结尾对祭祀真相给了解释。</p>
+            </div>
+          </article>
+
+          <article class="novel-card" data-cat="悬疑推理">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bixiange-yuye18/400/300" width="400" height="300" loading="lazy" alt="雨夜访客名单小说封面：雨夜门廊与名单">
+              <span class="badge">悬疑推理</span>
+              <span class="heat">热度 6.1万</span>
+            </div>
+            <div class="body">
+              <h3>雨夜访客名单</h3>
+              <div class="meta"><span>连载中</span><span>第 128 章</span><span>评分 4.4</span></div>
+              <div class="tags"><span class="tag">密室结构</span><span class="tag">来访者视角</span><span class="tag">叙述性诡计</span></div>
+              <p class="desc">暴雨夜民宿断电，登记簿上多出一个不存在的名字。全书用访客口供拼图，适合喜欢推敲细节的读者。</p>
+            </div>
+          </article>
+
+          <article class="novel-card" data-cat="古典武侠">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bixiange-daozou31/400/300" width="400" height="300" loading="lazy" alt="刀走偏锋录小说封面：旧刀与山道">
+              <span class="badge">古典武侠</span>
+              <span class="heat">热度 5.4万</span>
+            </div>
+            <div class="body">
+              <h3>刀走偏锋录</h3>
+              <div class="meta"><span>修订版</span><span>全 240 章</span><span>评分 4.6</span></div>
+              <div class="tags"><span class="tag hot">修订补章</span><span class="tag">江湖规矩</span><span class="tag">短打武戏</span></div>
+              <p class="desc">修订版补齐旧版缺失的三章，把主角拜师前的动机交代清楚。武戏写得克制，重招式逻辑而非奇遇。</p>
+            </div>
+          </article>
+
+          <article class="novel-card" data-cat="都市奇谈">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bixiange-baoan55/400/300" width="400" height="300" loading="lazy" alt="夜班保安日志小说封面：写字楼夜班岗亭">
+              <span class="badge">都市奇谈</span>
+              <span class="heat">热度 5.0万</span>
+            </div>
+            <div class="body">
+              <h3>夜班保安日志</h3>
+              <div class="meta"><span>连载中</span><span>第 143 章</span><span>评分 4.3</span></div>
+              <div class="tags"><span class="tag">写字楼怪谈</span><span class="tag">日志体</span><span class="tag">夜班题材</span></div>
+              <p class="desc">以值班记录格式推进，每篇日志对应一次巡查异常。形式新颖，缺点是前期节奏偏慢，需读到三十章。</p>
+            </div>
+          </article>
+
+          <article class="novel-card" data-cat="民俗怪谈">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bixiange-hedeng40/400/300" width="400" height="300" loading="lazy" alt="河灯不渡人小说封面：河面河灯与渡口">
+              <span class="badge">民俗怪谈</span>
+              <span class="heat">热度 4.7万</span>
+            </div>
+            <div class="body">
+              <h3>河灯不渡人</h3>
+              <div class="meta"><span>已完本</span><span>全 212 章</span><span>评分 4.5</span></div>
+              <div class="tags"><span class="tag">水乡禁忌</span><span class="tag hot">中篇完本</span><span class="tag">渡口传说</span></div>
+              <p class="desc">写渡口放灯的老规矩为何被人破坏。篇幅不长，适合作为民俗怪谈入门的第二本，读完再挑战长篇。</p>
+            </div>
+          </article>
+
+          <article class="novel-card" data-cat="悬疑推理">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bixiange-qiyue62/400/300" width="400" height="300" loading="lazy" alt="七月半不回头小说封面：中元夜色街巷">
+              <span class="badge">悬疑推理</span>
+              <span class="heat">热度 4.2万</span>
+            </div>
+            <div class="body">
+              <h3>七月半不回头</h3>
+              <div class="meta"><span>连载中</span><span>第 87 章</span><span>评分 4.2</span></div>
+              <div class="tags"><span class="tag">中元题材</span><span class="tag">时间线闭环</span><span class="tag">群像</span></div>
+              <p class="desc">同一晚被拆成七个人视角重述，读到后面才发现谁先越了规矩。群像叙事，建议连续读不要跳章。</p>
+            </div>
+          </article>
+
+        </div>
+        <div class="empty-msg" id="emptyMsg" hidden>当前筛选下暂时没有条目，切换“全部”可查看完整书单。</div>
+      </section>
+
+      <!-- 3. 更新动态 -->
+      <section class="board" id="updates">
+        <div class="board-head">
+          <h2>今日更新与连载动态</h2>
+          <span class="en">UPDATES</span>
+        </div>
+        <ul class="update-list">
+          <li><span class="time">06:40</span><span><span class="t">纸扎铺夜话</span><span class="s">第 214 章上线，第二卷“引魂灯”正式开篇。</span></span><span class="st new">新章</span></li>
+          <li><span class="time">06:12</span><span><span class="t">第九档案室</span><span class="s">第 176 章发布，编号 09-17 的旧案卷宗首次解密。</span></span><span class="st new">新章</span></li>
+          <li><span class="time">昨日 23:50</span><span><span class="t">末班地铁第 13 节</span><span class="s">第 92 章上线，主角在检修隧道发现第二块站牌。</span></span><span class="st">连载</span></li>
+          <li><span class="time">昨日 22:18</span><span><span class="t">雨夜访客名单</span><span class="s">更新第 128 章，登记簿上多出的名字终于有了出处。</span></span><span class="st">连载</span></li>
+          <li><span class="time">昨日 21:05</span><span><span class="t">夜班保安日志</span><span class="s">第 143 篇日志发布，地下二层巡查记录出现空页。</span></span><span class="st">连载</span></li>
+          <li><span class="time">11-27</span><span><span class="t">山神不吃供</span><span class="s">完本合集上架，含作者后记与三条支线补充章节。</span></span><span class="st">完本</span></li>
+          <li><span class="time">11-27</span><span><span class="t">刀走偏锋录</span><span class="s">修订版补齐三章，旧版读者可在目录看到“补遗”标记。</span></span><span class="st">修订</span></li>
+          <li><span class="time">11-26</span><span><span class="t">河灯不渡人</span><span class="s">全 212 章完结，渡口真相与放灯规矩一并交代。</span></span><span class="st">完本</span></li>
+          <li><span class="time">11-26</span><span><span class="t">七月半不回头</span><span class="s">第 87 章发布，第三个视角人物登场。</span></span><span class="st">连载</span></li>
+          <li><span class="time">11-25</span><span><span class="t">民俗怪谈专题</span><span class="s">新增 36 部完本条目，含山村、水乡、庙会三个子题。</span></span><span class="st new">专题</span></li>
+        </ul>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="board" id="categories">
+        <div class="board-head">
+          <h2>八个分类入口</h2>
+          <span class="en">CATEGORIES</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#featured"><strong>悬疑推理</strong><span>冷案、密室、口供拼图 · 418 部</span></a>
+          <a class="cat-item" href="#featured"><strong>民俗怪谈</strong><span>纸扎、祭山、放灯规矩 · 263 部</span></a>
+          <a class="cat-item" href="#featured"><strong>都市奇谈</strong><span>地铁、写字楼、老小区 · 197 部</span></a>
+          <a class="cat-item" href="#featured"><strong>古典武侠</strong><span>江湖规矩、短打武戏 · 142 部</span></a>
+          <a class="cat-item" href="#updates"><strong>灵异短篇集</strong><span>单章完结、睡前可读 · 96 部</span></a>
+          <a class="cat-item" href="#rank"><strong>盗墓探险</strong><span>古墓结构、行话考据 · 88 部</span></a>
+          <a class="cat-item" href="#longread"><strong>志怪笔记体</strong><span>短章串联、文言腔调 · 63 部</span></a>
+          <a class="cat-item" href="#news"><strong>民国诡事</strong><span>旧报纸体、租界奇案 · 54 部</span></a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="board" id="longread">
+        <div class="board-head">
+          <h2>深度解析：四类怪谈的写法差异与阅读成本</h2>
+          <span class="en">LONGREAD</span>
+        </div>
+        <div class="longread">
+          <p>
+            同样挂着“悬疑灵异”的标签，实际阅读体验可以差得很远。判断一本合不合口味，与其看书名，不如先分辨它属于哪一路写法。下面拆四类，说明各自的推进方式、常见篇幅和最容易踩的坑。
+          </p>
+
+          <h3>一、悬疑推理：读的是线索是否公平</h3>
+          <p>
+            这一路的骨架是案件。判断标准很直接：作者有没有在揭晓前把必要线索交给读者。《第九档案室》做得比较典型——每一卷开头会列出“档案条目”，关键证据都藏在条目里，读者理论上能和主角同时推理。反面情形是揭晓时突然引入前文从未出现的规则，读起来像被摆了一道。
+          </p>
+          <ul>
+            <li><b>篇幅：</b>长篇连载为主，单卷 30—50 章，适合按卷追。</li>
+            <li><b>成本：</b>需要记住人名与时间线，跳章容易断线。</li>
+            <li><b>典型条目：</b>《第九档案室》《雨夜访客名单》《七月半不回头》。</li>
+          </ul>
+
+          <h3>二、民俗怪谈：氛围优先，规矩是硬设定</h3>
+          <p>
+            这一路不靠诡计，靠“规矩”。纸扎铺不接哪三类活、祭山时哪句话不能说、放河灯为什么不能回头，这些禁忌本身就是故事的发动机。《纸扎铺夜话》把规矩写得细，主角每次破例都要付代价，读的是代价如何累积。这一路的坑在于规矩立得随意，作者想让它灵就灵、不想就忘，读久了会出戏。
+          </p>
+          <ul>
+            <li><b>篇幅：</b>长篇与中篇完本并存，完本更适合一次性追。</li>
+            <li><b>成本：</b>氛围依赖连续阅读，碎片化阅读效果打折。</li>
+            <li><b>典型条目：</b>《纸扎铺夜话》《山神不吃供》《河灯不渡人》。</li>
+          </ul>
+
+          <h3>三、都市奇谈：把熟悉空间拧出裂缝</h3>
+          <p>
+            场景越日常，效果越好。末班地铁、写字楼夜班、老小区电梯，这些空间读者有真实经验，一旦出现不合常理，代入感立刻成立。《末班地铁第 13 节》用短章体，每章一个乘客，主角负责串线；《夜班保安日志》用日志格式，靠记录本身的空白制造不安。这一路最容易写崩的地方是尺度失控，异常越写越大，反而失去日常感。
+          </p>
+
+          <h3>四、古典武侠与志怪笔记体：语言本身就是门槛</h3>
+          <p>
+            这一类读的是语言节奏与江湖逻辑。《刀走偏锋录》修订版把拜师动机补全后，人物行为才立得住；志怪笔记体则多是短章串联，一章一事，适合睡前读。判断合不合口味，先读三章看语感，能接受再往下。
+          </p>
+          <p>
+            四条路没有高下，只有成本差异。想要推理快感就选第一类，想要沉浸氛围选第二类，碎片时间选第三类，想慢读选第四类。精品小说笔仙阁把它们分栏陈列，本质上就是为了让这个判断更快完成。
+          </p>
+        </div>
+      </section>
+
+      <!-- 6. 体验指南 -->
+      <section class="board" id="guide">
+        <div class="board-head">
+          <h2>阅读路径：从哪本开始，怎么判断值不值得追</h2>
+          <span class="en">GUIDE</span>
+        </div>
+        <ol class="steps">
+          <li><b>第一步：先定类型，不先定书名</b>新手建议从《河灯不渡人》这类中篇完本入手，212 章、结构完整，读完能建立对民俗怪谈的基本预期，再挑战《纸扎铺夜话》这种两百章以上的长篇。</li>
+          <li><b>第二步：用前二十章试读判断文风</b>悬疑推理看线索是否公平，民俗怪谈看规矩是否稳定，都市奇谈看场景是否可信。二十章内如果主角行为逻辑已经矛盾，后面大概率不会好转。</li>
+          <li><b>第三步：看更新状态决定投入方式</b>连载中的长篇适合按日追，完本适合连读。像《七月半不回头》这种时间线闭环的故事，跳章会直接破坏体验。</li>
+          <li><b>第四步：同类条目横向比较</b>同是都市奇谈，《末班地铁第 13 节》是短章体，《夜班保安日志》是日志体，前者更适合通勤碎片读，后者需要连续两三天进入状态。</li>
+          <li><b>第五步：读完后回看作者埋的线</b>《第九档案室》的档案编号、《纸扎铺夜话》的灯油线索，都是二刷才看得清的部分，这也是长篇怪谈比短篇更耐读的原因。</li>
+        </ol>
+      </section>
+
+      <!-- 对照面板 -->
+      <section class="board" id="compare">
+        <div class="board-head">
+          <h2>三类怪谈要素对照</h2>
+          <span class="en">COMPARE</span>
+        </div>
+        <div class="compare">
+          <div class="compare-panel">
+            <header>民俗怪谈</header>
+            <ul>
+              <li><span>核心驱动</span><span>禁忌与代价</span></li>
+              <li><span>常见篇幅</span><span>200—400 章</span></li>
+              <li><span>更新节奏</span><span>日更 1—2 章</span></li>
+              <li><span>阅读门槛</span><span>低，重氛围</span></li>
+              <li><span>代表条目</span><span>纸扎铺夜话</span></li>
+            </ul>
+          </div>
+          <div class="compare-panel">
+            <header>悬疑推理</header>
+            <ul>
+              <li><span>核心驱动</span><span>线索与回收</span></li>
+              <li><span>常见篇幅</span><span>按卷 30—50 章</span></li>
+              <li><span>更新节奏</span><span>日更，卷末加更</span></li>
+              <li><span>阅读门槛</span><span>中，需记时间线</span></li>
+              <li><span>代表条目</span><span>第九档案室</span></li>
+            </ul>
+          </div>
+          <div class="compare-panel">
+            <header>都市奇谈</header>
+            <ul>
+              <li><span>核心驱动</span><span>日常空间异变</span></li>
+              <li><span>常见篇幅</span><span>80—150 章短章</span></li>
+              <li><span>更新节奏</span><span>日更或隔日更</span></li>
+              <li><span>阅读门槛</span><span>低，可碎片读</span></li>
+              <li><span>代表条目</span><span>末班地铁第13节</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="board" id="faq">
+        <div class="board-head">
+          <h2>常见问答</h2>
+          <span class="en">FAQ</span>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>悬疑灵异小说一般多久更新一次？</summary>
+            <div class="ans">长篇连载通常日更 1—2 章，遇卷末或修订会加更。像《纸扎铺夜话》这种进入新卷的条目，作者一般会连续更新三到五天稳住节奏；短篇集多按周更新，完本合集则不再变动。</div>
+          </details>
+          <details>
+            <summary>民俗怪谈和悬疑推理有什么区别？</summary>
+            <div class="ans">民俗怪谈靠禁忌与规矩推进，重点在氛围和代价，诡计往往是次要的；悬疑推理靠线索回收推进，读者被邀请一起推理。简单说，前者问“犯了规矩会怎样”，后者问“这件事是谁做的”。</div>
+          </details>
+          <details>
+            <summary>第一次接触这一类型，从哪本开始看比较好？</summary>
+            <div class="ans">建议从《河灯不渡人》这类中篇完本开始，212 章、结构完整，读完能建立基本预期。如果更喜欢推理，可以先读《第九档案室》第一卷；喜欢城市题材，从《末班地铁第 13 节》前二十章试读。</div>
+          </details>
+          <details>
+            <summary>这类小说的评判标准通常是什么？</summary>
+            <div class="ans">主要看三点：设定是否自洽（禁忌或推理规则有没有前后矛盾）、线索是否公平（关键信息有没有提前给出）、节奏是否稳定（中段是否注水）。评分 4.5 以上的条目一般在这三点上都不出明显短板。</div>
+          </details>
+          <details>
+            <summary>《纸扎铺夜话》和《山神不吃供》哪个更适合连读？</summary>
+            <div class="ans">《山神不吃供》已完本，386 章一次读完更连贯；《纸扎铺夜话》仍在连载，第二卷“引魂灯”刚开篇，适合按日追。想要完整体验选前者，想看长线伏笔回收选后者。</div>
+          </details>
+          <details>
+            <summary>古典武侠和志怪笔记体的语言会不会很难读？</summary>
+            <div class="ans">会有一定门槛，但比文言原文低得多。《刀走偏锋录》修订版以白话为主，只在对话里保留江湖腔；志怪笔记体多用短章，一章一事，读三章就能判断语感是否接受。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="board" id="comments">
+        <div class="board-head">
+          <h2>读者评论</h2>
+          <span class="lead">16 条 · 近七日</span>
+        </div>
+        <div class="comment-list">
+          <div class="comment"><div class="who"><span class="avatar">灯</span><span class="name">灯下抄书人</span><span class="on">评《纸扎铺夜话》</span></div><p>第二卷开篇那个灯油的细节，回看第一卷第七章才发现早就写了，这种伏笔回收挺舒服。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">雨</span><span class="name">雨夜不睡</span><span class="on">评《第九档案室》</span></div><p>第一卷结尾的推理我提前猜到了，但第二卷结构更稳。缺点是每卷开头人物太多，要记一会儿。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">末</span><span class="name">末班常客</span><span class="on">评《末班地铁第13节》</span></div><p>短章体很适合通勤读，一章一个故事，不会因为断更忘了前面。就是有些章收得太快。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">山</span><span class="name">山道折返</span><span class="on">评《山神不吃供》</span></div><p>完本一口气追完，祭祀流程写得很细。中段有点拖，但结尾解释得算清楚，没烂尾。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">纸</span><span class="name">纸上谈怪</span><span class="on">评民俗怪谈专题</span></div><p>新增的 36 部完本里挑了三本，《河灯不渡人》最惊喜，篇幅短但把放灯规矩讲透了。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">雨</span><span class="name">雨伞忘带</span><span class="on">评《雨夜访客名单》</span></div><p>叙述性诡计用得有点冒险，读到最后我接受了，但身边有朋友觉得被耍了，看个人口味。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">刀</span><span class="name">刀背藏身</span><span class="on">评《刀走偏锋录》</span></div><p>补的三章把拜师动机说清楚了，之前旧版那段一直觉得主角行为莫名其妙，现在顺多了。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">夜</span><span class="name">夜班三点半</span><span class="on">评《夜班保安日志》</span></div><p>日志体挺新鲜，但前三十章节奏真的太慢，我差点弃了，后面才好起来。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">七</span><span class="name">七月半凉</span><span class="on">评《七月半不回头》</span></div><p>群像时间线建议连着读，我中间隔了一周回来，人物关系全乱了，重新翻了两章才对上。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">河</span><span class="name">河灯一盏</span><span class="on">评《河灯不渡人》</span></div><p>中篇完本的好处就是不用等更新。渡口那段写得克制，没有硬塞解释。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">档</span><span class="name">档案编号09</span><span class="on">评《第九档案室》</span></div><p>喜欢它把关键证据放在档案条目里，读者能自己推。希望后面别突然加设定。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">铜</span><span class="name">铜锁生锈</span><span class="on">评悬疑推理分区</span></div><p>整体质量参差，建议先按评分 4.5 以上筛一轮，低于这个的有些中段注水明显。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">半</span><span class="name">半页笔记</span><span class="on">评志怪笔记体</span></div><p>睡前读一章刚好，语言偏古但不拗口。适合不想追长篇的时候换口味。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">客</span><span class="name">客从北来</span><span class="on">评《纸扎铺夜话》</span></div><p>规矩立得稳是优点，但主角破例的频率越来越高了，希望后面别把代价写轻。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">砖</span><span class="name">砖缝里的猫</span><span class="on">评都市奇谈分区</span></div><p>场景选得都挺日常，地铁、写字楼、老小区，代入感确实是这一路最大的优势。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">旧</span><span class="name">旧报纸角</span><span class="on">评民国诡事</span></div><p>旧报纸体读起来有意思，但这一路条目不多，54 部里能打的也就十来本。</p></div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="board" id="news">
+        <div class="board-head">
+          <h2>相关资讯</h2>
+          <span class="en">NEWS</span>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bixiange-news-folk36/600/400" width="600" height="400" loading="lazy" alt="民俗怪谈专题新增完本条目资讯配图：旧书与灯">
+            <div>
+              <h3>民俗怪谈专题新增 36 部完本条目</h3>
+              <div class="date">2026-11-25</div>
+              <p>新增条目集中在山村、水乡、庙会三个子题，其中《山神不吃供》《河灯不渡人》评分均在 4.5 以上，专题页已按子题重排。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bixiange-news-daozou31/600/400" width="600" height="400" loading="lazy" alt="刀走偏锋录修订版补章资讯配图：旧刀">
+            <div>
+              <h3>《刀走偏锋录》修订版补齐三章</h3>
+              <div class="date">2026-11-27</div>
+              <p>补遗章节集中在主角拜师前的动机交代，旧版读者可在目录中看到“补遗”标记，正文其余部分未改动。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bixiange-news-dangan09/600/400" width="600" height="400" loading="lazy" alt="第九档案室第二卷结构资讯配图：档案柜">
+            <div>
+              <h3>《第九档案室》第二卷改为单卷双案结构</h3>
+              <div class="date">2026-11-22</div>
+              <p>作者在卷首说明中表示，第二卷起每卷收束两个独立案，主线仍围绕档案室内部编号错乱推进，更新节奏不变。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bixiange-news-ditie13/600/400" width="600" height="400" loading="lazy" alt="都市奇谈短章体讨论资讯配图：地铁站台">
+            <div>
+              <h3>都市奇谈短章体讨论升温，读者关注断更风险</h3>
+              <div class="date">2026-11-20</div>
+              <p>《末班地铁第 13 节》等短章体条目因单章独立，被读者认为更适合碎片阅读，但连续断更时体验下降明显。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bixiange-news-qiyue62/600/400" width="600" height="400" loading="lazy" alt="七月半不回头群像叙事资讯配图：中元夜色">
+            <div>
+              <h3>《七月半不回头》第三视角登场，时间线加锁</h3>
+              <div class="date">2026-11-26</div>
+              <p>第 87 章引入第三个视角人物，作者在章末提示后续将不再重述同一晚，读者需按章节顺序阅读。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bixiange-news-baoan55/600/400" width="600" height="400" loading="lazy" alt="夜班保安日志更新节奏调整资讯配图：夜班岗亭">
+            <div>
+              <h3>《夜班保安日志》调整更新节奏为隔日更</h3>
+              <div class="date">2026-11-18</div>
+              <p>作者说明因资料整理需要，更新从日更改为隔日更，每篇日志篇幅相应加长，已发布章节不做修改。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="board" id="related">
+        <div class="board-head">
+          <h2>相关推荐与延伸方向</h2>
+          <span class="en">RELATED</span>
+        </div>
+        <div class="rec-tags">
+          <a href="#featured">纸扎禁忌题材<span class="c">12 部</span></a>
+          <a href="#featured">冷案重启结构<span class="c">9 部</span></a>
+          <a href="#featured">中元与放灯传说<span class="c">7 部</span></a>
+          <a href="#featured">日志体与档案体叙事<span class="c">15 部</span></a>
+          <a href="#featured">山村祭山规矩<span class="c">11 部</span></a>
+          <a href="#featured">江湖短打武戏<span class="c">8 部</span></a>
+          <a href="#featured">写字楼夜班题材<span class="c">6 部</span></a>
+          <a href="#featured">志怪笔记体短章<span class="c">13 部</span></a>
+        </div>
+      </section>
+
+      <!-- 11. 热门榜单 -->
+      <section class="board" id="rank">
+        <div class="board-head">
+          <h2>本周热门榜单</h2>
+          <span class="lead">按七日阅读与收藏综合</span>
+        </div>
+        <ol class="rank-list">
+          <li><span class="no">1</span><span class="nm">纸扎铺夜话<span class="sub">民俗怪谈 · 第 214 章 · 日更</span></span><span class="score">9.8 万</span></li>
+          <li><span class="no">2</span><span class="nm">第九档案室<span class="sub">悬疑推理 · 第二卷双案结构</span></span><span class="score">8.4 万</span></li>
+          <li><span class="no">3</span><span class="nm">末班地铁第 13 节<span class="sub">都市奇谈 · 短章体</span></span><span class="score">7.9 万</span></li>
+          <li><span class="no">4</span><span class="nm">山神不吃供<span class="sub">民俗怪谈 · 已完本 386 章</span></span><span class="score">6.6 万</span></li>
+          <li><span class="no">5</span><span class="nm">雨夜访客名单<span class="sub">悬疑推理 · 叙述性诡计</span></span><span class="score">6.1 万</span></li>
+          <li><span class="no">6</span><span class="nm">刀走偏锋录<span class="sub">古典武侠 · 修订补章</span></span><span class="score">5.4 万</span></li>
+          <li><span class="no">7</span><span class="nm">夜班保安日志<span class="sub">都市奇谈 · 日志体</span></span><span class="score">5.0 万</span></li>
+          <li><span class="no">8</span><span class="nm">河灯不渡人<span class="sub">民俗怪谈 · 已完本 212 章</span></span><span class="score">4.7 万</span></li>
+        </ol>
+      </section>
+
+    </div>
+
+    <!-- 右辅助栏 -->
+    <aside class="col-right" aria-label="辅助栏">
+      <div class="side-card">
+        <h2>实时热榜</h2>
+        <div class="inner">
+          <ol class="hot-side">
+            <li><span class="t">纸扎铺夜话</span><span class="m">9.8万</span></li>
+            <li><span class="t">第九档案室</span><span class="m">8.4万</span></li>
+            <li><span class="t">末班地铁第13节</span><span class="m">7.9万</span></li>
+            <li><span class="t">山神不吃供</span><span class="m">6.6万</span></li>
+            <li><span class="t">雨夜访客名单</span><span class="m">6.1万</span></li>
+            <li><span class="t">刀走偏锋录</span><span class="m">5.4万</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <h2>本页目录</h2>
+        <div class="inner">
+          <ul class="dir-list">
+            <li><a href="#overview">领域概览</a></li>
+            <li><a href="#featured">精选书单</a></li>
+            <li><a href="#updates">更新动态</a></li>
+            <li><a href="#categories">分类入口</a></li>
+            <li><a href="#longread">深度解析</a></li>
+            <li><a href="#guide">阅读路径</a></li>
+            <li><a href="#faq">常见问答</a></li>
+            <li><a href="#rank">热门榜单</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="quote-card">
+        <div class="q">“规矩立得住，怪谈才有分量。”</div>
+        <div class="by">——《纸扎铺夜话》作者手记</div>
+      </div>
+
+      <div class="side-card">
+        <h2>完本速取</h2>
+        <div class="inner">
+          <ul class="dir-list">
+            <li><a href="#featured">山神不吃供 · 386 章</a></li>
+            <li><a href="#featured">河灯不渡人 · 212 章</a></li>
+            <li><a href="#featured">刀走偏锋录 · 240 章</a></li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-name">精品小说笔仙阁</span>
+        <span class="brand-sub">NOVEL PAVILION</span>
+        <p>以中式怪谈、悬疑推理与民俗题材为主线的长篇与短篇集藏书阁，按类型、更新状态与读者评分分层陈列，供读者挑选与追更。</p>
+      </div>
+      <div class="footer-col">
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#categories">悬疑推理</a></li>
+          <li><a href="#categories">民俗怪谈</a></li>
+          <li><a href="#categories">都市奇谈</a></li>
+          <li><a href="#categories">古典武侠</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>阅读入口</h3>
+        <ul>
+          <li><a href="#featured">精选书单</a></li>
+          <li><a href="#updates">今日更新</a></li>
+          <li><a href="#rank">热门榜单</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>帮助与说明</h3>
+        <ul>
+          <li><a href="#guide">阅读路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comments">读者评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精品小说笔仙阁 · 内容为示例条目，评分与热度为站内统计口径</span>
+      <span class="links">
+        <a href="#overview">关于内容</a>
+        <a href="#faq">条目说明</a>
+        <a href="#top">回到顶部</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  if(menuBtn&&nav){
+    menuBtn.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=1024){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var filterBtns=document.querySelectorAll('.filter-bar button');
+  var cards=document.querySelectorAll('#cardGrid .novel-card');
+  var emptyMsg=document.getElementById('emptyMsg');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      var f=btn.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=match?'':'none';
+        if(match)shown++;
+      });
+      if(emptyMsg)emptyMsg.hidden=shown!==0;
+    });
+  });
+
+  var form=document.getElementById('searchForm');
+  var input=document.getElementById('searchInput');
+  if(form&&input){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var q=input.value.trim().toLowerCase();
+      var shown=0;
+      cards.forEach(function(card){
+        var text=card.textContent.toLowerCase();
+        var match=!q||text.indexOf(q)>-1;
+        card.style.display=match?'':'none';
+        if(match)shown++;
+      });
+      if(emptyMsg){
+        emptyMsg.hidden=shown!==0;
+        emptyMsg.textContent=shown===0?('未找到与“'+input.value.trim()+'”相关的书单，试试书名、类型或标签关键词。'):'';
+      }
+      var target=document.getElementById('featured');
+      if(target)target.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  }
+})();
+</script>
+</body>
+              </html>
